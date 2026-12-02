@@ -1,0 +1,25 @@
+# macOS and editor artifacts
+.DS_Store
+._*
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Generated Helm packages and build output
+/dist/
+/php-helm-poc-*.tgz
+/php-helm-poc/*.tgz
+/php-helm-poc/charts/*.tgz
+
+# Local overrides and environment files; keep shared values YAML tracked
+values*.local.yaml
+values*.local.yml
+.env
+.env.*
+!.env.example
+
+# Argo CD application files
+argocd_*.yaml
+argo_cd_poc_project.yaml
